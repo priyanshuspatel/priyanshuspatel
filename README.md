@@ -1,43 +1,39 @@
-# Priyanshu Patel
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg" alt="PRIYANSHU — Full-Stack, AI &amp; Web3 Builder · B.Tech IT (DEPSTAR, CHARUSAT)" width="100%"></picture>
+</p>
 
-B.Tech IT Student (DEPSTAR, CHARUSAT) · Full-Stack, AI & Web3 Builder
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/about-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/about-light.svg" alt="About — git log" width="100%"></picture>
+</p>
 
-Anand, Gujarat, India
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stack-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stack-light.svg" alt="Tech Stack" width="100%"></picture>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/priyanshuspatel) [![Portfolio](https://img.shields.io/badge/Portfolio-334155?style=flat-square)](https://my-portfolio-weld-zeta-27.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-334155?style=flat-square)](https://www.linkedin.com/in/priyanshu-patel-3881ba370/) [![X](https://img.shields.io/badge/X-334155?style=flat-square&logo=x&logoColor=white)](https://x.com/PriyanshuPedbb) [![Email](https://img.shields.io/badge/Email-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:priyanshuspatel495@gmail.com)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stats-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/stats-light.svg" alt="GitHub Stats" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/languages-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/languages-light.svg" alt="Top Languages" width="49%"></picture>
+</p>
 
-I am a second-year Information Technology undergraduate at DEPSTAR, CHARUSAT, building full-stack web applications and practical AI agents while exploring Web3 and blockchain development. Most of my time goes into shipping hackathon prototypes, contributing to open source, and working toward Google Summer of Code (GSoC).
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg" alt="Contribution Streak" width="100%"></picture>
+</p>
 
-## What I'm Focusing On
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/projects-heading-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/projects-heading-light.svg" alt="Featured Projects" width="100%"></picture>
+</p>
 
-- Building full-stack web applications with React, Next.js, and FastAPI.
-- Experimenting with practical AI agents using AWS Bedrock and the Strands Agents SDK.
-- Exploring smart contracts, Solidity, and Web3 fundamentals.
-- Contributing to open source and preparing for GSoC alongside hackathons such as Smart India Hackathon (SIH), Adobe University Hackathon, and MLH Global Hack Week.
+<p align="center">
+  <a href="https://github.com/priyanshuspatel/StudentGrowthAgent"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-0-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-0-light.svg" alt="StudentGrowthAgent: AI agent monitoring student attendance, grades, and workload." width="49%"></picture></a> <a href="https://github.com/priyanshuspatel/LittleTimeMachine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-1-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-1-light.svg" alt="LittleTimeMachine: AI-powered outdoor nostalgia experience with real-world quests and memory cards." width="49%"></picture></a>
+</p>
 
-## Featured Projects
+<p align="center">
+  <a href="https://github.com/priyanshuspatel/Still_Loading..."><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-2-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-2-light.svg" alt="Still_Loading...: Personal hardware-software build project." width="49%"></picture></a> <a href="https://github.com/priyanshuspatel/CreatorOs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-3-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/project-3-light.svg" alt="CreatorOs: Creator-OS workspace project." width="49%"></picture></a>
+</p>
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [StudentGrowthAgent](https://github.com/priyanshuspatel/StudentGrowthAgent) | AI agent that monitors student attendance, grades, and workload. | AWS Strands Agents SDK · Amazon Bedrock · Streamlit |
-| [LittleTimeMachine](https://github.com/priyanshuspatel/LittleTimeMachine) | AI-powered outdoor nostalgia experience with real-world quests, reflections, and narrated memory cards. | — |
-| [Still_Loading...](https://github.com/priyanshuspatel/Still_Loading...) | Personal build project. | — |
-| [CreatorOs](https://github.com/priyanshuspatel/CreatorOs) | Creator-OS workspace project. | — |
+<p align="center">
+  <a href="https://my-portfolio-weld-zeta-27.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-0-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-0-light.svg" alt="Portfolio (vercel.app)" width="23%"></picture></a> <a href="https://github.com/priyanshuspatel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-1-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-1-light.svg" alt="GitHub (@priyanshuspatel)" width="23%"></picture></a> <a href="https://www.linkedin.com/in/priyanshu-patel-3881ba370/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-2-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-2-light.svg" alt="LinkedIn (priyanshu-patel)" width="23%"></picture></a> <a href="mailto:priyanshuspatel495@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-3-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/link-3-light.svg" alt="Email (priyanshuspatel495)" width="23%"></picture></a>
+</p>
 
-## Tech Stack
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-334155?style=flat-square&logo=javascript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-334155?style=flat-square&logo=solidity&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-334155?style=flat-square&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
-
-### Web & AI
-
-![React](https://img.shields.io/badge/React-334155?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-334155?style=flat-square&logo=nextdotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-334155?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-334155?style=flat-square&logo=streamlit&logoColor=white) ![AWS Bedrock](https://img.shields.io/badge/AWS%20Bedrock-334155?style=flat-square) ![Strands Agents SDK](https://img.shields.io/badge/Strands%20Agents%20SDK-334155?style=flat-square)
-
-### Web3 & Tools
-
-![Blockchain](https://img.shields.io/badge/Blockchain-334155?style=flat-square) ![Hardhat](https://img.shields.io/badge/Hardhat-334155?style=flat-square) ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334155?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-334155?style=flat-square&logo=docker&logoColor=white)
-
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyanshuspatel&show_icons=true&theme=transparent&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuspatel&layout=compact&theme=transparent&hide_border=true&card_width=320)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/footer-light.svg"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date" width="100%"></picture>
+</p>
