@@ -860,13 +860,17 @@ ${fontCss}
   });
 }
 
-function pictureBlock({ baseUrl, name, alt, width }) {
-  const darkSrc = `${baseUrl}/${name}-dark.svg`;
-  const lightSrc = `${baseUrl}/${name}-light.svg`;
+function pictureBlock({ baseUrl, name, alt, width, hashes }) {
+  const darkFile = `${name}-dark.svg`;
+  const lightFile = `${name}-light.svg`;
+  const darkV = hashes?.get(darkFile) ? `?v=${hashes.get(darkFile)}` : '';
+  const lightV = hashes?.get(lightFile) ? `?v=${hashes.get(lightFile)}` : '';
+  const darkSrc = `${baseUrl}/${darkFile}${darkV}`;
+  const lightSrc = `${baseUrl}/${lightFile}${lightV}`;
   return `<picture><source media="(prefers-color-scheme: dark)" srcset="${darkSrc}"><source media="(prefers-color-scheme: light)" srcset="${lightSrc}"><img src="${lightSrc}" alt="${esc(alt)}" width="${width}"></picture>`;
 }
 
-function buildReadme(config) {
+function buildReadme(config, hashes) {
   const projects = config.projects ?? [];
   const links = config.links ?? [];
   const branch = config.branch || 'main';
@@ -881,6 +885,7 @@ function buildReadme(config) {
         name: `project-${idx}`,
         alt: `${p.name}: ${p.description}`,
         width: '49%',
+        hashes,
       })}</a>`;
     });
     projectPairs.push(`<p align="center">\n  ${pair.join(' ')}\n</p>`);
@@ -893,31 +898,32 @@ function buildReadme(config) {
         name: `link-${idx}`,
         alt: `${l.label} (${l.handle})`,
         width: '23%',
+        hashes,
       })}</a>`
   );
 
   return `<p align="center">
-  ${pictureBlock({ baseUrl, name: 'header', alt: `${config.headerName || config.username} — ${config.role}`, width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'header', alt: `${config.headerName || config.username} — ${config.role}`, width: '100%', hashes })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'about', alt: 'About — git log', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'about', alt: 'About — git log', width: '100%', hashes })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'stack', alt: 'Tech Stack', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'stack', alt: 'Tech Stack', width: '100%', hashes })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'stats', alt: 'GitHub Stats', width: '49%' })} ${pictureBlock({ baseUrl, name: 'languages', alt: 'Top Languages', width: '49%' })}
+  ${pictureBlock({ baseUrl, name: 'stats', alt: 'GitHub Stats', width: '49%', hashes })} ${pictureBlock({ baseUrl, name: 'languages', alt: 'Top Languages', width: '49%', hashes })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'streak', alt: 'Contribution Streak', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'streak', alt: 'Contribution Streak', width: '100%', hashes })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'projects-heading', alt: 'Featured Projects', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'projects-heading', alt: 'Featured Projects', width: '100%', hashes })}
 </p>
 
 ${projectPairs.join('\n\n')}
@@ -927,7 +933,7 @@ ${projectPairs.join('\n\n')}
 </p>
 
 <p align="center">
-  ${pictureBlock({ baseUrl, name: 'footer', alt: 'git push origin main — Everything up-to-date', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'footer', alt: 'git push origin main — Everything up-to-date', width: '100%', hashes })}
 </p>
 `;
 }
@@ -962,6 +968,7 @@ async function main() {
 
   const accentName = config.accent || 'red';
   let renderedCount = 0;
+  const hashes = new Map();
 
   for (const mode of ['light', 'dark']) {
     const theme = getTheme(mode, accentName);
@@ -988,11 +995,12 @@ async function main() {
     for (const [name, content] of files.entries()) {
       validateSvg(content, name);
       await fs.writeFile(path.join(CARDS_DIR, name), content, 'utf8');
+      hashes.set(name, crypto.createHash('sha1').update(content).digest('hex').slice(0, 8));
       renderedCount += 1;
     }
   }
 
-  const readme = buildReadme(config);
+  const readme = buildReadme(config, hashes);
   await fs.writeFile(README_PATH, readme, 'utf8');
   console.log(`Rendered ${renderedCount} SVG cards to profile/cards/ and updated README.md`);
 }

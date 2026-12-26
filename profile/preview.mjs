@@ -79,7 +79,7 @@ function buildHtml(readmeHtml) {
       document.getElementById('btn-dark').classList.toggle('active', mode === 'dark');
       document.querySelectorAll('picture img').forEach((img) => {
         const src = img.getAttribute('src');
-        img.setAttribute('src', src.replace(/-(light|dark)\\.svg$/, '-' + mode + '.svg'));
+        img.setAttribute('src', src.replace(/-(light|dark)\\.svg(\\?.*)?$/, '-' + mode + '.svg'));
       });
     }
   </script>
