@@ -92,11 +92,10 @@ const server = http.createServer(async (req, res) => {
 
   if (urlPath === '/' || urlPath === '/index.html') {
     const readme = await fs.readFile(path.join(ROOT, 'README.md'), 'utf8');
-    // Strip <picture> sources in preview so JS toggle controls light/dark reliably
-    const cleanHtml = readme.replace(
-      /<picture><source[^>]*><source[^>]*>(<img[^>]*>)<\/picture>/g,
-      '<picture>$1</picture>'
-    );
+    // Strip <picture> sources and map raw.githubusercontent.com URLs to local files in preview
+    const cleanHtml = readme
+      .replace(/<picture><source[^>]*><source[^>]*>(<img[^>]*>)<\/picture>/g, '<picture>$1</picture>')
+      .replace(/https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/(profile\/cards\/[^"]+)/g, '/$1');
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
     res.end(buildHtml(cleanHtml));
     return;

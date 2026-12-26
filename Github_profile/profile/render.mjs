@@ -854,19 +854,24 @@ ${fontCss}
   });
 }
 
-function pictureBlock({ name, alt, width }) {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg"><img src="profile/cards/${name}-light.svg" alt="${esc(alt)}" width="${width}"></picture>`;
+function pictureBlock({ baseUrl, name, alt, width }) {
+  const darkSrc = `${baseUrl}/${name}-dark.svg`;
+  const lightSrc = `${baseUrl}/${name}-light.svg`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="${darkSrc}"><source media="(prefers-color-scheme: light)" srcset="${lightSrc}"><img src="${lightSrc}" alt="${esc(alt)}" width="${width}"></picture>`;
 }
 
 function buildReadme(config) {
   const projects = config.projects ?? [];
   const links = config.links ?? [];
+  const branch = config.branch || 'main';
+  const baseUrl = `https://raw.githubusercontent.com/${config.username}/${config.username}/${branch}/profile/cards`;
 
   const projectPairs = [];
   for (let i = 0; i < projects.length; i += 2) {
     const pair = projects.slice(i, i + 2).map((p, offset) => {
       const idx = i + offset;
       return `<a href="${esc(p.url)}">${pictureBlock({
+        baseUrl,
         name: `project-${idx}`,
         alt: `${p.name}: ${p.description}`,
         width: '49%',
@@ -878,6 +883,7 @@ function buildReadme(config) {
   const linkItems = links.map(
     (l, idx) =>
       `<a href="${esc(l.url)}">${pictureBlock({
+        baseUrl,
         name: `link-${idx}`,
         alt: `${l.label} (${l.handle})`,
         width: '23%',
@@ -885,27 +891,27 @@ function buildReadme(config) {
   );
 
   return `<p align="center">
-  ${pictureBlock({ name: 'header', alt: `${config.headerName || config.username} — ${config.role}`, width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'header', alt: `${config.headerName || config.username} — ${config.role}`, width: '100%' })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'about', alt: 'About — git log', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'about', alt: 'About — git log', width: '100%' })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'stack', alt: 'Tech Stack', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'stack', alt: 'Tech Stack', width: '100%' })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'stats', alt: 'GitHub Stats', width: '49%' })} ${pictureBlock({ name: 'languages', alt: 'Top Languages', width: '49%' })}
+  ${pictureBlock({ baseUrl, name: 'stats', alt: 'GitHub Stats', width: '49%' })} ${pictureBlock({ baseUrl, name: 'languages', alt: 'Top Languages', width: '49%' })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'streak', alt: 'Contribution Streak', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'streak', alt: 'Contribution Streak', width: '100%' })}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'projects-heading', alt: 'Featured Projects', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'projects-heading', alt: 'Featured Projects', width: '100%' })}
 </p>
 
 ${projectPairs.join('\n\n')}
@@ -915,7 +921,7 @@ ${projectPairs.join('\n\n')}
 </p>
 
 <p align="center">
-  ${pictureBlock({ name: 'footer', alt: 'git push origin main — Everything up-to-date', width: '100%' })}
+  ${pictureBlock({ baseUrl, name: 'footer', alt: 'git push origin main — Everything up-to-date', width: '100%' })}
 </p>
 `;
 }
