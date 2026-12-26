@@ -8,14 +8,14 @@ const CONFIG_PATH = path.join(__dirname, 'config.json');
 const OUTPUT_PATH = path.join(__dirname, 'data', 'github.json');
 
 const LANG_COLORS = {
-  Python: '#2DD4BF',
-  JavaScript: '#F1E05A',
-  TypeScript: '#3178C6',
+  Python: '#E34C26',
+  JavaScript: '#3178C6',
+  TypeScript: '#F1E05A',
   Solidity: '#AA6746',
   'C++': '#F34B7D',
   C: '#555555',
   Java: '#B07219',
-  HTML: '#E34C26',
+  HTML: '#2DD4BF',
   CSS: '#563D7C',
   Shell: '#89E051',
   Jupyter: '#DA5B0B',

@@ -504,7 +504,12 @@ async function renderLanguagesCard(data, theme) {
   const title = 'Top Languages';
   const sampleLabel = data.isSample ? 'Sample data' : '';
 
-  const LANG_COLOR_OVERRIDES = { Python: '#2DD4BF' };
+  const LANG_COLOR_OVERRIDES = {
+    Python: '#E34C26',
+    HTML: '#2DD4BF',
+    TypeScript: '#F1E05A',
+    JavaScript: '#3178C6',
+  };
   const totalSize = data.languages.reduce((s, l) => s + l.size, 0) || 1;
   const topLangs = data.languages.slice(0, 5).map((l) => ({
     name: l.name,
