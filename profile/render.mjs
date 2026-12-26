@@ -127,34 +127,97 @@ function formatDateRange(start, end) {
 
 async function readPortraitMatrix(photoRelPath) {
   const fullPath = path.resolve(ROOT, photoRelPath);
+  const meta = await sharp(fullPath).metadata();
+
+  // If the source image is already pixel art (<= 80x80), preserve its exact grid size and RGB colors
+  if (meta.width && meta.height && meta.width <= 80 && meta.height <= 80) {
+    const { data, info } = await sharp(fullPath)
+      .ensureAlpha()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    const cols = info.width;
+    const rows = info.height;
+    const ref = [data[0], data[1], data[2]];
+    const toHex = (r, g, b) =>
+      `#${((1 << 24) + (r << 16) + (g << 8) + b).toString(16).slice(1).toUpperCase()}`;
+
+    const matrix = [];
+    for (let r = 0; r < rows; r++) {
+      const row = [];
+      for (let c = 0; c < cols; c++) {
+        const i = (r * cols + c) * 4;
+        const R = data[i];
+        const G = data[i + 1];
+        const B = data[i + 2];
+        const A = data[i + 3];
+        if (A < 128) {
+          row.push({ hex: null, isBg: true });
+        } else {
+          const isBg = Math.hypot(R - ref[0], G - ref[1], B - ref[2]) <= 12;
+          row.push({ hex: toHex(R, G, B), isBg });
+        }
+      }
+      matrix.push(row);
+    }
+    return { cols, rows, exactColors: true, cells: matrix };
+  }
+
   const { data } = await sharp(fullPath)
-    .resize(40, 40, { fit: 'cover', position: 'attention' })
-    .grayscale()
+    .resize(40, 40, { fit: 'cover', position: 'top' })
+    .ensureAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
 
-  // Sample corners to detect plain bright background
-  const corners = [data[0], data[39], data[39 * 40], data[39 * 40 + 39]];
-  const avgCorner = corners.reduce((a, b) => a + b, 0) / 4;
-  const bgThreshold = avgCorner > 200 ? Math.min(242, avgCorner - 16) : 246;
+  const px = (r, c) => {
+    const i = (r * 40 + c) * 4;
+    return [data[i], data[i + 1], data[i + 2], data[i + 3]];
+  };
+  const colorDist = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+
+  // Flood-fill uniform background from top corners (and treat transparent pixels as background)
+  const bg = new Uint8Array(40 * 40);
+  const queue = [];
+  const ref = px(0, 0);
+  for (const [sr, sc] of [[0, 0], [0, 39]]) {
+    const p = px(sr, sc);
+    if (p[3] < 128 || colorDist(p, ref) <= 20) {
+      bg[sr * 40 + sc] = 1;
+      queue.push([sr, sc]);
+    }
+  }
+  while (queue.length > 0) {
+    const [r, c] = queue.shift();
+    for (const [dr, dc] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const nr = r + dr;
+      const nc = c + dc;
+      if (nr < 0 || nr >= 40 || nc < 0 || nc >= 40) continue;
+      const k = nr * 40 + nc;
+      if (bg[k]) continue;
+      const p = px(nr, nc);
+      if (p[3] < 128 || colorDist(p, ref) <= 20) {
+        bg[k] = 1;
+        queue.push([nr, nc]);
+      }
+    }
+  }
 
   const matrix = [];
   for (let r = 0; r < 40; r++) {
     const row = [];
     for (let c = 0; c < 40; c++) {
-      const lum = data[r * 40 + c];
-      if (lum >= bgThreshold) {
+      if (bg[r * 40 + c]) {
         row.push(-1); // empty square
       } else {
-        // Map 0..bgThreshold into 0..6 (0 = lightest feature, 6 = darkest feature)
-        const norm = 1 - lum / bgThreshold;
-        const shade = Math.min(6, Math.max(0, Math.floor(norm * 7)));
+        const [R, G, B] = px(r, c);
+        const lum = 0.299 * R + 0.587 * G + 0.114 * B;
+        // Map 0..255 into 0..6 (0 = lightest feature, 6 = darkest feature)
+        const shade = Math.min(6, Math.max(0, Math.floor((1 - lum / 255) * 7)));
         row.push(shade);
       }
     }
     matrix.push(row);
   }
-  return matrix;
+  return { cols: 40, rows: 40, exactColors: false, cells: matrix };
 }
 
 function baseSvg({ width, height, theme, css, body, title }) {
@@ -213,24 +276,50 @@ ${fontCss}
 
   const parts = [];
 
-  // Left: 40x40 portrait grid
-  const pSize = 7;
-  const pPitch = 8;
-  const pX0 = 48;
-  const pY0 = 50;
-  for (let r = 0; r < 40; r++) {
-    for (let c = 0; c < 40; c++) {
-      const shadeIdx = portraitMatrix[r][c];
-      const x = pX0 + c * pPitch;
-      const y = pY0 + r * pPitch;
-      if (shadeIdx === -1) {
-        parts.push(`<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1.5" fill="${theme.squares[0]}"/>`);
-      } else {
-        // Light mode: darker feature -> darker shade; Dark mode: flipped so bright highlights pop
-        const colorIdx = theme.mode === 'dark' ? 6 - shadeIdx : shadeIdx;
-        const fill = theme.portrait[colorIdx];
-        const delay = ((r + c) * 0.018).toFixed(3);
-        parts.push(`<rect class="px" style="animation-delay:${delay}s" x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1.5" fill="${fill}"/>`);
+  // Left: pixel-art portrait grid
+  if (portraitMatrix.exactColors) {
+    const { cols, rows, cells } = portraitMatrix;
+    const pPitch = Math.min(320 / cols, 320 / rows);
+    const pSize = +(pPitch * 0.84).toFixed(2);
+    const gridW = cols * pPitch;
+    const gridH = rows * pPitch;
+    const pX0 = 48 + (320 - gridW) / 2;
+    const pY0 = 50 + (320 - gridH) / 2;
+
+    parts.push(`<rect x="${(pX0 - 6).toFixed(1)}" y="${(pY0 - 6).toFixed(1)}" width="${(gridW + 12).toFixed(1)}" height="${(gridH + 12).toFixed(1)}" rx="8" fill="#140A0B" stroke="${theme.border}"/>`);
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const cell = cells[r][c];
+        if (!cell.hex) continue;
+        const x = +(pX0 + c * pPitch).toFixed(2);
+        const y = +(pY0 + r * pPitch).toFixed(2);
+        if (cell.isBg) {
+          parts.push(`<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="0.8" fill="${cell.hex}"/>`);
+        } else {
+          const delay = ((r + c) * 0.012).toFixed(3);
+          parts.push(`<rect class="px" style="animation-delay:${delay}s" x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="0.8" fill="${cell.hex}"/>`);
+        }
+      }
+    }
+  } else {
+    const pSize = 7;
+    const pPitch = 8;
+    const pX0 = 48;
+    const pY0 = 50;
+    for (let r = 0; r < 40; r++) {
+      for (let c = 0; c < 40; c++) {
+        const shadeIdx = portraitMatrix.cells[r][c];
+        const x = pX0 + c * pPitch;
+        const y = pY0 + r * pPitch;
+        if (shadeIdx === -1) {
+          parts.push(`<rect x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1.5" fill="${theme.squares[0]}"/>`);
+        } else {
+          // Light mode: darker feature -> darker shade; Dark mode: flipped so bright highlights pop
+          const colorIdx = theme.mode === 'dark' ? 6 - shadeIdx : shadeIdx;
+          const fill = theme.portrait[colorIdx];
+          const delay = ((r + c) * 0.018).toFixed(3);
+          parts.push(`<rect class="px" style="animation-delay:${delay}s" x="${x}" y="${y}" width="${pSize}" height="${pSize}" rx="1.5" fill="${fill}"/>`);
+        }
       }
     }
   }

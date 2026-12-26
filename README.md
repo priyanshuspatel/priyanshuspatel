@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-dark.svg?v=43a9a31b"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg?v=7c56693d"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg?v=7c56693d" alt="PRIYANSHU — Full-Stack, AI &amp; Web3 Builder · B.Tech IT (DEPSTAR, CHARUSAT)" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-dark.svg?v=56ea56db"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg?v=096998c3"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/header-light.svg?v=096998c3" alt="PRIYANSHU — Full-Stack, AI &amp; Web3 Builder · B.Tech IT (DEPSTAR, CHARUSAT)" width="100%"></picture>
 </p>
 
 <p align="center">
