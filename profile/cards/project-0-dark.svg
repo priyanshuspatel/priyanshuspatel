@@ -26,7 +26,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 <text x="56" y="43" font-size="18" font-weight="700" fill="#FBF3EC">StudentGrowthAgent</text>
 <text x="34" y="82" font-size="14" fill="#A98F8B">AI agent monitoring student attendance, grades, and</text>
 <text x="34" y="106" font-size="14" fill="#A98F8B">workload.</text>
-<rect x="34" y="163" width="12" height="12" rx="2" fill="#3572A5"/>
+<rect x="34" y="163" width="12" height="12" rx="2" fill="#2DD4BF"/>
 <text x="54" y="174" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
 <rect x="506" y="157" width="90" height="24" rx="4" fill="#1D0F10" stroke="#2E1A1C"/>
 <text x="551" y="173" text-anchor="middle" font-size="12" fill="#A98F8B">Streamlit</text>

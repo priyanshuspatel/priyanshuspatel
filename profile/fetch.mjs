@@ -8,7 +8,7 @@ const CONFIG_PATH = path.join(__dirname, 'config.json');
 const OUTPUT_PATH = path.join(__dirname, 'data', 'github.json');
 
 const LANG_COLORS = {
-  Python: '#3572A5',
+  Python: '#2DD4BF',
   JavaScript: '#F1E05A',
   TypeScript: '#3178C6',
   Solidity: '#AA6746',
@@ -106,7 +106,7 @@ async function fetchWithGraphQL(username, token) {
       if (!name) continue;
       const existing = languageMap.get(name) ?? {
         name,
-        color: edge.node?.color || LANG_COLORS[name] || '#8b949e',
+        color: LANG_COLORS[name] || edge.node?.color || '#8b949e',
         size: 0,
       };
       existing.size += edge.size || 0;

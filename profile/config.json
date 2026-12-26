@@ -47,7 +47,7 @@
       "url": "https://github.com/priyanshuspatel/StudentGrowthAgent",
       "description": "AI agent monitoring student attendance, grades, and workload.",
       "language": "Python",
-      "languageColor": "#3572A5",
+      "languageColor": "#2DD4BF",
       "tags": ["AI Agents", "Bedrock", "Streamlit"]
     },
     {

@@ -68,7 +68,7 @@ export function getSampleData(username) {
       weeks,
     },
     languages: [
-      { name: 'Python', color: '#3572A5', size: 42000 },
+      { name: 'Python', color: '#2DD4BF', size: 42000 },
       { name: 'JavaScript', color: '#F1E05A', size: 24000 },
       { name: 'TypeScript', color: '#3178C6', size: 15000 },
       { name: 'Solidity', color: '#AA6746', size: 9000 },
