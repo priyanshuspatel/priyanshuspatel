@@ -1,0 +1,18 @@
+{
+  "name": "github_profile",
+  "version": "1.0.0",
+  "description": "B.Tech IT Student (DEPSTAR, CHARUSAT) · Full-Stack, AI & Web3 Builder",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "6.0.0",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

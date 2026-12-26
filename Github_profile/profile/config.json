@@ -1,0 +1,104 @@
+{
+  "username": "priyanshuspatel",
+  "headerName": "PRIYANSHU",
+  "role": "Full-Stack, AI & Web3 Builder · B.Tech IT (DEPSTAR, CHARUSAT)",
+  "location": "Anand, India",
+  "photo": "profile/photo.png",
+  "accent": "red",
+  "about": [
+    {
+      "message": "feat: build AI agents with AWS Bedrock & Strands SDK",
+      "date": "today"
+    },
+    {
+      "message": "chore: explore Solidity, smart contracts & Web3",
+      "date": "this week"
+    },
+    {
+      "message": "ship: StudentGrowthAgent & hackathon builds",
+      "date": "last month"
+    },
+    {
+      "message": "init: started B.Tech IT at DEPSTAR, CHARUSAT",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Solidity", "icon": "solidity" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "SQL", "icon": "sql" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "AWS Bedrock", "icon": "aws" },
+    { "name": "Strands SDK", "icon": "strands" },
+    { "name": "Hardhat", "icon": "hardhat" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Docker", "icon": "docker" }
+  ],
+  "projects": [
+    {
+      "name": "StudentGrowthAgent",
+      "url": "https://github.com/priyanshuspatel/StudentGrowthAgent",
+      "description": "AI agent monitoring student attendance, grades, and workload.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AI Agents", "Bedrock", "Streamlit"]
+    },
+    {
+      "name": "LittleTimeMachine",
+      "url": "https://github.com/priyanshuspatel/LittleTimeMachine",
+      "description": "AI-powered outdoor nostalgia experience with real-world quests and memory cards.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["AI", "Quests", "Memory"]
+    },
+    {
+      "name": "Still_Loading...",
+      "url": "https://github.com/priyanshuspatel/Still_Loading...",
+      "description": "Personal hardware-software build project.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["Hardware", "Build", "Pixels"]
+    },
+    {
+      "name": "CreatorOs",
+      "url": "https://github.com/priyanshuspatel/CreatorOs",
+      "description": "Creator-OS workspace project.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Workspace", "Web", "Tools"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "vercel.app",
+      "url": "https://my-portfolio-weld-zeta-27.vercel.app/",
+      "icon": "portfolio"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@priyanshuspatel",
+      "url": "https://github.com/priyanshuspatel",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "priyanshu-patel",
+      "url": "https://www.linkedin.com/in/priyanshu-patel-3881ba370/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "priyanshuspatel495",
+      "url": "mailto:priyanshuspatel495@gmail.com",
+      "icon": "gmail"
+    }
+  ]
+}
