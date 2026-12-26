@@ -119,7 +119,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect x="201" y="164" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:0.752s" x="201" y="164" width="19" height="19" rx="3" fill="#E34C26"/>
 <rect x="224" y="164" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:0.768s" x="224" y="164" width="19" height="19" rx="3" fill="#E34C26"/>
+<rect class="lcell" style="animation-delay:0.768s" x="224" y="164" width="19" height="19" rx="3" fill="#F1E05A"/>
 <rect x="247" y="164" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:0.784s" x="247" y="164" width="19" height="19" rx="3" fill="#F1E05A"/>
 <rect x="40" y="187" width="19" height="19" rx="3" fill="#F1E2DD"/>
@@ -177,7 +177,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect x="178" y="233" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.216s" x="178" y="233" width="19" height="19" rx="3" fill="#F1E05A"/>
 <rect x="201" y="233" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.232s" x="201" y="233" width="19" height="19" rx="3" fill="#F1E05A"/>
+<rect class="lcell" style="animation-delay:1.232s" x="201" y="233" width="19" height="19" rx="3" fill="#2DD4BF"/>
 <rect x="224" y="233" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.248s" x="224" y="233" width="19" height="19" rx="3" fill="#2DD4BF"/>
 <rect x="247" y="233" width="19" height="19" rx="3" fill="#F1E2DD"/>
@@ -187,7 +187,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect x="63" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.296s" x="63" y="256" width="19" height="19" rx="3" fill="#2DD4BF"/>
 <rect x="86" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.312s" x="86" y="256" width="19" height="19" rx="3" fill="#2DD4BF"/>
+<rect class="lcell" style="animation-delay:1.312s" x="86" y="256" width="19" height="19" rx="3" fill="#3178C6"/>
 <rect x="109" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.328s" x="109" y="256" width="19" height="19" rx="3" fill="#3178C6"/>
 <rect x="132" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
@@ -197,15 +197,15 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect x="178" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.376s" x="178" y="256" width="19" height="19" rx="3" fill="#3178C6"/>
 <rect x="201" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.392s" x="201" y="256" width="19" height="19" rx="3" fill="#3178C6"/>
+<rect class="lcell" style="animation-delay:1.392s" x="201" y="256" width="19" height="19" rx="3" fill="#4F5D95"/>
 <rect x="224" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.408s" x="224" y="256" width="19" height="19" rx="3" fill="#8b949e"/>
+<rect class="lcell" style="animation-delay:1.408s" x="224" y="256" width="19" height="19" rx="3" fill="#4F5D95"/>
 <rect x="247" y="256" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.424s" x="247" y="256" width="19" height="19" rx="3" fill="#8b949e"/>
+<rect class="lcell" style="animation-delay:1.424s" x="247" y="256" width="19" height="19" rx="3" fill="#4F5D95"/>
 <rect x="40" y="279" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.440s" x="40" y="279" width="19" height="19" rx="3" fill="#8b949e"/>
+<rect class="lcell" style="animation-delay:1.440s" x="40" y="279" width="19" height="19" rx="3" fill="#4F5D95"/>
 <rect x="63" y="279" width="19" height="19" rx="3" fill="#F1E2DD"/>
-<rect class="lcell" style="animation-delay:1.456s" x="63" y="279" width="19" height="19" rx="3" fill="#8b949e"/>
+<rect class="lcell" style="animation-delay:1.456s" x="63" y="279" width="19" height="19" rx="3" fill="#7A5E5A"/>
 <rect x="86" y="279" width="19" height="19" rx="3" fill="#F1E2DD"/>
 <rect class="lcell" style="animation-delay:1.472s" x="86" y="279" width="19" height="19" rx="3" fill="#7A5E5A"/>
 <rect x="109" y="279" width="19" height="19" rx="3" fill="#F1E2DD"/>
@@ -224,7 +224,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect class="lcell" style="animation-delay:1.584s" x="247" y="279" width="19" height="19" rx="3" fill="#7A5E5A"/>
 <rect x="312" y="80" width="14" height="14" rx="3" fill="#E34C26"/>
 <text x="336" y="92" font-size="14" font-weight="700" fill="#1E0B0C">Python</text>
-<text x="590" y="92" text-anchor="end" font-size="14" fill="#7A5E5A">49%</text>
+<text x="590" y="92" text-anchor="end" font-size="14" fill="#7A5E5A">48%</text>
 <rect x="312" y="116" width="14" height="14" rx="3" fill="#F1E05A"/>
 <text x="336" y="128" font-size="14" font-weight="700" fill="#1E0B0C">TypeScript</text>
 <text x="590" y="128" text-anchor="end" font-size="14" fill="#7A5E5A">29%</text>
@@ -234,10 +234,10 @@ text { font-family: 'JetBrains Mono', monospace; }
 <rect x="312" y="188" width="14" height="14" rx="3" fill="#3178C6"/>
 <text x="336" y="200" font-size="14" font-weight="700" fill="#1E0B0C">JavaScript</text>
 <text x="590" y="200" text-anchor="end" font-size="14" fill="#7A5E5A">5%</text>
-<rect x="312" y="224" width="14" height="14" rx="3" fill="#8b949e"/>
+<rect x="312" y="224" width="14" height="14" rx="3" fill="#4F5D95"/>
 <text x="336" y="236" font-size="14" font-weight="700" fill="#1E0B0C">PHP</text>
 <text x="590" y="236" text-anchor="end" font-size="14" fill="#7A5E5A">4%</text>
 <rect x="312" y="260" width="14" height="14" rx="3" fill="#7A5E5A"/>
 <text x="336" y="272" font-size="14" font-weight="700" fill="#1E0B0C">Other</text>
-<text x="590" y="272" text-anchor="end" font-size="14" fill="#7A5E5A">8%</text>
+<text x="590" y="272" text-anchor="end" font-size="14" fill="#7A5E5A">9%</text>
 </svg>
