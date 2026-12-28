@@ -31,6 +31,9 @@ query ProfileStats($login: String!) {
     followers {
       totalCount
     }
+    allRepositories: repositories(ownerAffiliations: OWNER) {
+      totalCount
+    }
     repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: { field: STARGAZERS, direction: DESC }) {
       totalCount
       nodes {
@@ -122,11 +125,11 @@ async function fetchWithGraphQL(username, token) {
     username: user.login,
     followers: user.followers?.totalCount ?? 0,
     stats: {
-      commits: (contrib.totalCommitContributions ?? 0) + (contrib.restrictedContributionsCount ?? 0),
+      commits: contrib.contributionCalendar?.totalContributions ?? ((contrib.totalCommitContributions ?? 0) + (contrib.restrictedContributionsCount ?? 0)),
       pullRequests: contrib.totalPullRequestContributions ?? 0,
       issues: contrib.totalIssueContributions ?? 0,
       stars: totalStars,
-      repos: user.repositories?.totalCount ?? repos.length,
+      repos: user.allRepositories?.totalCount ?? user.repositories?.totalCount ?? repos.length,
     },
     calendar: contrib.contributionCalendar,
     languages,
