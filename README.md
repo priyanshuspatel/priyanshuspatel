@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-dark.svg?v=f4c045ed"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg?v=9558e332"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg?v=9558e332" alt="Contribution Streak" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-dark.svg?v=f366b18e"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg?v=f1a0c2eb"><img src="https://raw.githubusercontent.com/priyanshuspatel/priyanshuspatel/main/profile/cards/streak-light.svg?v=f1a0c2eb" alt="Contribution Streak" width="100%"></picture>
 </p>
 
 <p align="center">
